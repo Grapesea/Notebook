@@ -9,3 +9,5 @@ docs/inspiration.md
 tests/
 __pycache__/
 .cache/webp/
+log.md
+docs/research/paper_reading/log.md

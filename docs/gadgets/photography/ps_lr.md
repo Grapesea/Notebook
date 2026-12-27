@@ -18,6 +18,8 @@
 
 #### 添加版权文字并设置居中
 
+字体：Freestyle Script
+
 ```
 © 2026 Grapesea in xxx
 ```

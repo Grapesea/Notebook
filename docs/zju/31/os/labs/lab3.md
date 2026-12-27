@@ -2,7 +2,7 @@
 
 [TOC]
 
->  [实验文档地址](https://os.pages.zjusct.io/fa26/doc-shoulidan/lab2/)
+>  [实验文档地址](https://os.pages.zjusct.io/fa26/doc-shoulidan/lab3/)
 >
 > 本次实验的目标是：让内核正式进入“虚拟世界”——实现 RISC-V 的 Sv39 分页式虚拟内存系统.
 

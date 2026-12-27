@@ -224,15 +224,23 @@ nav:
       - 操作系统: 
         - 概述: zju/31/os/index.md
         - labs:
-          - lab0 (Linux内核调试): zju/31/os/labs/lab0.md
-          - lab1 (内核启动与时钟中断): zju/31/os/labs/lab1.md
-          - lab2 (抢占式内核线程调度): zju/31/os/labs/lab2.md
-          - Lab3： Sv39 分页式虚拟内存系统: zju/31/os/labs/lab3.md
+          - Clangd: zju/31/os/labs/clangd.md
+          - Lab0 (Linux内核调试): zju/31/os/labs/lab0.md
+          - Lab1 (内核启动与时钟中断): zju/31/os/labs/lab1.md
+          - Lab2 (抢占式内核线程调度): zju/31/os/labs/lab2.md
+          - Lab3 (Sv39 分页式虚拟内存系统): zju/31/os/labs/lab3.md
+          - Lab4 (用户态): zju/31/os/labs/lab4.md
+          - Lab5 (缺页异常与 Fork 机制): zju/31/os/labs/lab5.md
+          - Lab6 (FAT32 文件系统): zju/31/os/labs/lab6.md
+          - 上机考试: zju/31/os/labs/exam.md
       - 计算机网络:         
         - 概述: zju/31/web/index.md
         - Lab1: zju/31/web/lab1.md
         - Lab2: zju/31/web/lab2.md
-        - Lab3 (网络接口与 IP 路由器): zju/31/web/lab3.md
+        - Lab3: zju/31/web/lab3.md
+        - Lab4: zju/31/web/lab4.md
+        - Lab5: zju/31/web/lab5.md
+        - Lab6: zju/31/web/lab6.md
       - B/S体系软件设计: 
         - 概述: zju/31/bs/index.md
       - 自然语言处理: 
@@ -240,6 +248,8 @@ nav:
         - labs:
           - 1.Word2vec实验: zju/31/nlp/labs/1.md
           - 2.机器翻译实验: zju/31/nlp/labs/2.md
+          - 3.Prompt Tuning实验: zju/31/nlp/labs/3.md
+          - 4.CoT实验: zju/31/nlp/labs/4.md
       - 习概: 
         - 概述: zju/31/xjp/index.md
   - 语言学习:
@@ -339,8 +349,11 @@ nav:
         - Lab01: csdiy/mit6.1810/labs/01.md
         - Lab02: csdiy/mit6.1810/labs/02.md
         - Lab03: csdiy/mit6.1810/labs/03.md
+        - Lab04: csdiy/mit6.1810/labs/04.md
       - xv6文档阅读:
         - Chap 01: csdiy/mit6.1810/xv6/01.md
+        - Chap 02: csdiy/mit6.1810/xv6/02.md
+        - Chap 03: csdiy/mit6.1810/xv6/03.md
       - Homework: csdiy/mit6.1810/homework.md
     - Stanford CS144 & UCB CS168 Computer Network:
       - 课程计划: csdiy/cs144/index.md
@@ -442,6 +455,8 @@ nav:
         - Graph-S³: research/paper_reading/rag/Graph-S3.md
         - GTA-RAG: research/paper_reading/rag/GTA-RAG.md
         - DecomposeR: research/paper_reading/rag/DecomposeR.md
+        - CROG: research/paper_reading/rag/CROG.md
+        - GraphDancer: research/paper_reading/rag/GraphDancer.md
       - others:
         - vAttention - OS: research/paper_reading/others/vAttention.md
         - PagedAttention - OS: research/paper_reading/others/PagedAttention.md
@@ -524,6 +539,16 @@ nav:
       - 图灵完备(Turing Complete): 
         - 导航: intern_work/oj/turingcomplete/index.md
         - 题解: intern_work/oj/turingcomplete/writeup.md
+    - go:
+      - 资源汇总: intern_work/go/index.md
+      - mit6.5840-sp26:
+        - 资源汇总: intern_work/go/mit6.5840-sp26/index.md
+        - papers:
+          - MapReduce: intern_work/go/mit6.5840-sp26/papers/1mapreduce.md
+    - web_develop:
+      - fullstackopen:
+        - 资源汇总: intern_work/web_develop/fullstackopen/index.md
+        - Part 0: intern_work/web_develop/fullstackopen/0.md  
   - 编程语言&工具备忘:
     - 工具目录: tools/index.md
     - Git拾遗: tools/git.md
@@ -532,8 +557,9 @@ nav:
     - Python: tools/python.md
     - C++: tools/cpp.md
     - Marp插件配置: tools/marp.md
-    - Claude-Projects Prompts: tools/claude-projects.md
     - 网络配置拾遗: tools/ssh-web-vpn.md
+    - Prompts Templates: tools/prompts_template.md
+    - LaTeX: tools/latex.md
   - CTF: 
     - 笔记目录: ctf/index.md
     - CTF101笔记: ctf/ctf101.md
@@ -579,13 +605,13 @@ nav:
       - 资源目录: gadgets/photography/index.md
       - Photoshop & Lightroom 使用: gadgets/photography/ps_lr.md
     - 旅途记录:
+      - 旅游目的地清单: gadgets/travel/bucketlist.md
       - 上海1日游: gadgets/travel/shanghai_1.md
       - 苏州1.5日游: gadgets/travel/suzhou_1.md
       - 无锡1.5日游: gadgets/travel/wuxi_1.md
       - 临安太子尖(20260426): gadgets/travel/taizijian20260426.md
       - 丽水3日游: gadgets/travel/lishui_1.md
       - 温哥华2周旅行见闻: gadgets/travel/vancouver.md
-      - 旅游目的地清单: gadgets/travel/bucketlist.md
       - 太姥山-嵛山岛-牛郎岗 3日: gadgets/travel/yushan_island_20261018.md
   - 友链:
     - Grapesea的朋友们: friends/friends.md

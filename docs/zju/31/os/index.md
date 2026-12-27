@@ -29,27 +29,40 @@
 
 > [!IMPORTANT] +课程资源
 >
-> 操作系统：
+> 操作系统资源：
 >
 > * [操作系统 - 浙江大学课程攻略共享计划](https://qsctech.github.io/zju-icicles/操作系统/)
->
 > * [Wintermelon的资源汇总](https://wintermelonc.github.io/WintermelonC_Docs/zju/compulsory_courses/operating_system/)
->
-> * [【学习天地】操作系统（tag:OS）](https://www.cc98.org/topic/6404410) 有回忆题
->
 > * [NoughtQ的笔记](https://note.noughtq.top/sys/os/)
->
 > * [Undertree前辈的笔记](https://undtree.github.io/Notes/CS/OS/)
+> * [天谶前辈的资料](https://www.cc98.org/topic/5794803)
+>
+> 操作系统期末：
+>
+> * [2025-2026期末回忆卷](https://www.cc98.org/topic/6404410)
+> * [2023-2024期末回忆卷](https://www.cc98.org/topic/5797608/)
+>
+> * [2022-2023期末回忆卷](https://www.cc98.org/topic/5507217)
+>
+> * [2020-2021期末回忆卷](https://www.cc98.org/topic/5024979)
+> * [2019-2020, 2020-2021期末回忆卷](https://github.com/QSCTech/zju-icicles/blob/master/操作系统/考试复习资料/exam.md)
 >
 > 计算机系统II & III（操作系统部分）：
 >
 > * [25-26秋冬 计算机系统II 填空题与大题（tag：sys2）](https://www.cc98.org/topic/6404832)
 > * [计算机系统 II (sys2-fa25) 期末考试回忆考点](https://www.cc98.org/topic/6404841)
 > * [计算机系统2部分我在考场上看不懂的选择题](https://www.cc98.org/topic/6404882)
-> * [计算机系统Ⅱ - 现实的荒原](https://nest.shrike505.cc/notes/ComputerScience/ComputerSystem2/#operating-system)
-> * 
 >
-> 一些值得参考的csdiy资源：
+> Sys系列笔记：
+>
+> * [计算机系统Ⅱ - 现实的荒原](https://nest.shrike505.cc/notes/ComputerScience/ComputerSystem2/#operating-system)
+>
+> Sys小测：
+>
+> * [计算机系统 Ⅱ 申文博、刘海风、常瑞、卢立老师班 2026-2027 学年秋冬学期第一次小测](https://www.cc98.org/topic/6718874)
+> * [计算机系统 Ⅱ 申文博、刘海风、常瑞、卢立老师班 2026-2027 学年秋冬学期第二次小测](https://www.cc98.org/topic/6752930)
+>
+> 一些值得参考的csdiy资源：（说实话没时间看）
 >
 > * [Operating System Concepts - Practice Exercises](https://codex.cs.yale.edu/avi/os-book/OS10/practice-exercises/index-solu.html)
 >
@@ -60,5 +73,5 @@
 > 八股：
 >
 > * [lansongxx](https://lansongxx.github.io/MyStudyNote/handbook/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F.html)
-> * 
 
+> Prompt：根据整个项目框架，浏览其中的5个分支（lab1-lab5，忽略lab6分支），根据以下重点考察内容出10道 Leetcode 模式的模拟机考试题：：1. ...；2. ...；3. ... 注意机考是单文件编程题，时长2h，题目为3道，你需要控制难度合理出题，将你出的各要点的对应题目放在各branch根目录下的final_test/文件夹中，且每道题目单独列一个文件夹，包含markdown文件题干、单文件答题入口、测试文件（放在final_test/<题目序号+题目名字>/test/下），将总的模拟试题描述文件在每个branch的根目录中都放一份
